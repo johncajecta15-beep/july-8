@@ -1,0 +1,101 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.white-center-card{
+    background-color: bisque;
+    padding: 20px 10px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.white-center-card h1 {
+    color: crimson;
+    font-size: 40px;
+    font-weight: 600;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#detail_section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;   
+}
+
+.details_section_row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.details_section_row small {
+    margin-left: auto;
+}
+
+.details_section_row img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.details_section_row p {
+    font-family: "Lobster Two", sans-serif;
+}
+button {
+    background-color: palevioletred;
+    cursor:grab;
+    border-radius: 10px;
+    padding: 12px 20px;
+    border:none;
+    outline: none;
+    color: white;
+}
+
+.Action {
+    margin-left: auto;
+    cursor: pointer;
+    background-color: chartreuse;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    padding: 7px;
+}
+
+.row-1 {
+    background-color: crimson;
+}
+
+.row-2 {
+    background-color: black;
+    color: hotpink;
+}
+
+.row-3 {
+    background-color: darkviolet;
+}
+button:hover {
+    background-color: darkcyan;
+    transition: 1.8s;
+}
